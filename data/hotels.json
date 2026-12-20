@@ -1,0 +1,83 @@
+[
+  [
+    "A",
+    "Tokyo",
+    15000,
+    35.68,
+    139.76,
+    [
+      "wifi",
+      "desk",
+      "gym"
+    ],
+    "quiet business hotel near station",
+    "15:00"
+  ],
+  [
+    "B",
+    "Tokyo",
+    15500,
+    35.689,
+    139.76,
+    [
+      "wifi",
+      "desk",
+      "gym"
+    ],
+    "business hotel near station",
+    "14:00"
+  ],
+  [
+    "C",
+    "Tokyo",
+    9000,
+    35.681,
+    139.76,
+    [
+      "wifi"
+    ],
+    "budget hostel shared rooms",
+    null
+  ],
+  [
+    "D",
+    "Tokyo",
+    30000,
+    35.684,
+    139.765,
+    [
+      "wifi",
+      "gym",
+      "pool"
+    ],
+    "luxury hotel spa pool",
+    "16:00"
+  ],
+  [
+    "E",
+    "Osaka",
+    15000,
+    34.69,
+    135.5,
+    [
+      "wifi",
+      "desk",
+      "gym"
+    ],
+    "quiet business hotel near station",
+    "15:00"
+  ],
+  [
+    "F",
+    "Tokyo",
+    13500,
+    35.693,
+    139.76,
+    [
+      "wifi",
+      "desk"
+    ],
+    "quiet business inn",
+    "15:00"
+  ]
+]

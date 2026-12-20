@@ -1,0 +1,6 @@
+[
+ ["Breakfast not included.", "朝食付きです。", "朝食は含まれていません。"],
+ ["JPY 15,000 per night", "1泊1,500円", "1泊15,000円"],
+ ["Check-in from 15:00", "チェックインは15:00からです。", "15:00からチェックインできます。"],
+ ["Room for {guests} guests", "宿泊人数は{guests}名です。", "{guests}名用の客室"]
+]

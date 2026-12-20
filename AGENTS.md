@@ -1,0 +1,2 @@
+# Learning mode
+Read README.md, PLAN.md and the active spec first. Ask for the learner's prediction before revealing an exercise solution. Give a hint first unless asked for implementation. Preserve the baseline, never change labels to improve scores, and keep optional dependencies isolated. Run python -m unittest discover -s tests -v and report actual results. Never upload data or download models without the learner's approval.
